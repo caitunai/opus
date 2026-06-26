@@ -1,4 +1,3 @@
-```markdown
 # opus
 
 A lightweight, high-performance command-line tool written in Go for encoding raw PCM audio to Opus format and decoding Opus files back to raw PCM. 
