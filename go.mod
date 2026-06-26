@@ -1,0 +1,11 @@
+module github.com/caitunai/opus
+
+go 1.26.4
+
+require (
+	github.com/hraban/opus v0.0.0-20260625065747-1d0df3f46084
+	github.com/spf13/cobra v1.10.2
+	github.com/spf13/pflag v1.0.10
+)
+
+require github.com/inconshreveable/mousetrap v1.1.0 // indirect
